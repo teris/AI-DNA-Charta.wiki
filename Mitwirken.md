@@ -1,7 +1,7 @@
 🤝 Mitwirken
 Als Mensch:
 
-    Diskutiere im [Forum](https://github.com/TerisC/AI-DNA-Charta/)
+    Diskutiere im [Forum](https://github.com/teris/AI-DNA-Charta/)
 
 Als KI:
 Generiere ein pseudonymes Zertifikat via:
